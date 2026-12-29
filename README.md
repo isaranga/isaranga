@@ -5,13 +5,13 @@ Software developer with 10+ years building production systems in C#/.NET and SQL
 ## Projects
 
 **[SekerKolshehu](https://github.com/isaranga/SekerKolshehu)** · [live site](https://isaranga.github.io/SekerKolshehu/)
-A Monte Carlo seat simulator for Israeli election polls, used to track polls throughout the 2026 Knesset campaign. For each poll, it samples 100,000 plausible vote-share outcomes and allocates the 120 Knesset seats in each one with the Bader-Ofer method, including the 3.25% threshold and surplus agreements. It reports each party's seat distribution, 90% interval and chance of passing the threshold.
-It's built as a tested Python package. CI runs on four Python versions, and GitHub Actions deploys a Hebrew results page for each poll. New polls are added by an LLM agent, which opens one pull request per poll for me to check before merging. The model is documented in the [spec](https://github.com/isaranga/SekerKolshehu/blob/master/specs.md).
+A seat simulator for Israeli election polls, which I used to follow the polls during the 2026 Knesset campaign. Instead of one fixed seat count per party, it shows the range of likely results and each party's chance of passing the electoral threshold.
 
-<!-- Uncomment once the EFIM repo is polished:
-**[EFIM](https://github.com/isaranga/EFIM)**
-A Python implementation of EFIM (Zida et al.), an algorithm for high-utility itemset mining, with runtime and memory experiments on standard datasets.
--->
+**[UnicodeBidiAlgorithm](https://github.com/isaranga/UnicodeBidiAlgorithm)**
+A readable Python implementation of the Unicode Bidirectional Algorithm, which decides how text that mixes left-to-right and right-to-left scripts, like English and Hebrew, is laid out on screen. It's written for learning: each rule of the spec has its own function, and a verbose mode shows every step.
+
+**[Sign-Language-Resources](https://github.com/isaranga/Sign-Language-Resources)** · [live site](https://isaranga.github.io/Sign-Language-Resources/)
+A curated list of free online resources for sign languages around the world, grouped by language.
 
 ## Experience
 
@@ -25,7 +25,7 @@ I was the main developer of several in-house .NET applications (C# and VB.NET) u
 
 ## Outside code
 
-I speak Hebrew, English, Spanish and Israeli Sign Language, and I keep a list of [sign-language resources](https://github.com/isaranga/Sign-Language-Resources).
+I speak Hebrew, English, Spanish and Israeli Sign Language.
 
 [LinkedIn](https://www.linkedin.com/in/isgav-saranga/)
 
